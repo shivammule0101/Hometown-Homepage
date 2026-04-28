@@ -1,0 +1,117 @@
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+    url("satara_main.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: black;
+    border-radius: 6px;
+    cursor: pointer;
+    
+
+}
+.hero button:hover{
+    background-color: gray;
+}
+.about {
+    padding: 50px;
+    text-align: center;
+}
+.places {
+    display: flex;
+    justify-content: center;   /* centers horizontally */
+    align-items: flex-start;
+    gap: 30px;                 /* equal spacing */
+    padding: 40px 20px;
+    flex-wrap: wrap;           /* responsive */
+}
+
+/* CARD */
+.card {
+    width: 250px;
+    text-align: center;
+
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.guide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.guide img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;   /* prevents stretching */
+    border-radius: 50%;  /* makes it circular (pro look) */
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+.typing-text {
+    font-size: 22px;
+    color: white;
+
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+
+    border-right: 3px solid white;
+
+    animation: typing 4s steps(34) infinite,
+               blink 0.7s step-end infinite;
+}
+
+/* Instead of width, use max-width */
+@keyframes typing {
+    0%   { max-width: 0 }
+    80%  { max-width: 100% }
+    100% { max-width: 100% }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
